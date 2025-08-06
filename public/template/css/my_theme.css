@@ -1,0 +1,27 @@
+/* 🌿 Top Bar Background - Emerald Green */
+.navbar {
+    background-color: #2ecc71 !important;
+}
+
+/* 🌿 Text and Icon Color - White for readability */
+.navbar .nav-link,
+.navbar .nav-link .text-dark,
+.navbar .dropdown-menu a {
+    color: #ffffff !important;
+}
+
+/* 🌿 Dropdown Menu Background */
+.navbar .dropdown-menu {
+    background-color: #27ae60; /* slightly darker green */
+}
+
+/* 🌿 Dropdown Menu Hover */
+.navbar .dropdown-menu a:hover {
+    background-color: #1e8449;
+    color: #ffffff;
+}
+
+/* 🌿 Optional: Avatar border or styling */
+.navbar .avatar {
+    border: 2px solid #ffffff;
+}
